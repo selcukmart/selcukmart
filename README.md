@@ -8,6 +8,8 @@ Most of my production work lives in private GitLab repositories, so this profile
 - **Delta AI Station:** an MCP server for the same platform. OAuth 2.1/PKCE, JSON-RPC 2.0, 23 role-gated tools across 4 user roles, Anthropic Messages API.
 - **Legacy modernization at FLZR:** moved a 1.6M-line PHP platform to Symfony 7.4 and API Platform 4.2 in live production with zero downtime. 184 tables restructured, 98 routes migrated, 379 API tests, GitLab CI/CD to Kubernetes, OpenTelemetry.
 
+**Open source:** [advanced-search](https://github.com/selcukmart/advanced-search), a Symfony bundle for declarative admin search: filter-axis join pruning, saved searches, fail-closed multi-tenancy, and Bootstrap, light and Tailwind themes. 248 tests, Symfony 6.4 to 8.
+
 **Stack:** PHP 8.x · Symfony · API Platform · Doctrine · MySQL · Redis · Docker · Kubernetes/Helm · GitLab CI/CD · OpenTelemetry · Vue.js · Claude Code / MCP
 
 **Writing:** a four-part series on [Medium](https://medium.com/@martselcuk) about the modernization
