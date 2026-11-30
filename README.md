@@ -10,7 +10,7 @@ Most of my production work lives in private GitLab repositories, so this profile
 
 **Stack:** PHP 8.x · Symfony · API Platform · Doctrine · MySQL · Redis · Docker · Kubernetes/Helm · GitLab CI/CD · OpenTelemetry · Vue.js · Claude Code / MCP
 
-**Writing:** aa four-part series on [Medium](https://medium.com/@martselcuk) about the modernization
+**Writing:** a four-part series on [Medium](https://medium.com/@martselcuk) about the modernization
 1. [1.6 Million Lines, Zero Namespaces: A PHP Modernization War Story](https://medium.com/@martselcuk/1-6-million-lines-zero-namespaces-a-php-modernization-war-story-99923d0a161f?sk=e486b1598fe4ba81701ab381597436dc)
 2. [184 Tables Renamed, 98 Routes Migrated: Bringing Symfony to a Legacy PHP Monolith](https://medium.com/@martselcuk/184-tables-renamed-98-routes-migrated-bringing-symfony-to-a-legacy-php-monolith-54e50e82ce7e?sk=980a685d4827d82e07f46e57c72b5ba9)
 3. [From Hand-Built CSS to Metronic 8: Reskinning a PHP Monolith Without Downtime](https://medium.com/@martselcuk/from-hand-built-css-to-metronic-8-reskinning-a-php-monolith-without-downtime-d7b626520e1a?sk=9d624bfce2e8fbc30b7ae49e2d3d3869)
