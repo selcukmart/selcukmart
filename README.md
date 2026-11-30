@@ -10,12 +10,14 @@ Most of my production work lives in private GitLab repositories, so this profile
 
 **Stack:** PHP 8.x · Symfony · API Platform · Doctrine · MySQL · Redis · Docker · Kubernetes/Helm · GitLab CI/CD · OpenTelemetry · Vue.js · Claude Code / MCP
 
-**Writing:** a four-part series on Medium about the modernization
-- 1.6 Million Lines, Zero Namespaces: A PHP Modernization War Story
-- 184 Tables Renamed, 98 Routes Migrated: Bringing Symfony to a Legacy PHP Monolith
-- From Hand-Built CSS to Metronic 8: Reskinning a PHP Monolith Without Downtime
-- From $_GET to #[ApiResource]: The Final Phase of a PHP Modernization
+**Writing:** aa four-part series on [Medium](https://medium.com/@martselcuk) about the modernization
+1. [1.6 Million Lines, Zero Namespaces: A PHP Modernization War Story](https://medium.com/@martselcuk/1-6-million-lines-zero-namespaces-a-php-modernization-war-story-99923d0a161f?sk=e486b1598fe4ba81701ab381597436dc)
+2. [184 Tables Renamed, 98 Routes Migrated: Bringing Symfony to a Legacy PHP Monolith](https://medium.com/@martselcuk/184-tables-renamed-98-routes-migrated-bringing-symfony-to-a-legacy-php-monolith-54e50e82ce7e?sk=980a685d4827d82e07f46e57c72b5ba9)
+3. [From Hand-Built CSS to Metronic 8: Reskinning a PHP Monolith Without Downtime](https://medium.com/@martselcuk/from-hand-built-css-to-metronic-8-reskinning-a-php-monolith-without-downtime-d7b626520e1a?sk=9d624bfce2e8fbc30b7ae49e2d3d3869)
+4. [From $_GET to #[ApiResource]: The Final Phase of a PHP Modernization](https://medium.com/@martselcuk/from-get-to-apiresource-the-final-phase-of-a-php-modernization-d4d528bc3e8c?sk=b63ad12ceabb5ad97ac32a91255588e9)
+
+Also: [A 216-Digit Problem, a One-Second Budget, and Two Commented-Out Lines](https://medium.com/@martselcuk/a-216-digit-problem-a-one-second-budget-and-two-commented-out-lines-fd6c35e327de?sk=e0ba8fb66b59cf831bd053b324098dae)
 
 Certified in ISO 27001 and the EU AI Act.
 
-[LinkedIn](https://www.linkedin.com/in/selcukmart/) · martselcuk@gmail.com
+[LinkedIn](https://www.linkedin.com/in/selcukmart/) · [Medium](https://medium.com/@martselcuk) · martselcuk@gmail.com
